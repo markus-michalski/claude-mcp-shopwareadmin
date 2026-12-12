@@ -1,9 +1,9 @@
 # claude-mcp-shopwareadmin
 
-MCP Server for Shopware 6 shop management via Claude Code. 43 specialized tools for products, content generation, SEO, media, orders, mail templates, and more.
+> [!WARNING]
+> **This project is archived and no longer maintained.** It receives no updates, including security fixes, and its dependencies are outdated. Do not use it in production. The online documentation has been removed.
 
-**Docs DE:** [faq.markus-michalski.net/de/mcp/shopware-admin](https://faq.markus-michalski.net/de/mcp/shopware-admin)
-**Docs EN:** [faq.markus-michalski.net/en/mcp/shopware-admin](https://faq.markus-michalski.net/en/mcp/shopware-admin)
+MCP Server for Shopware 6 shop management via Claude Code. 42 specialized tools for products, content generation, SEO, media, orders, mail templates, and more.
 
 ## Installation
 
